@@ -1,13 +1,26 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import image from "../images/img.jpg?responsive";
+import { ResponsiveImage } from "@responsive-image/react/responsive-image.js";
+import "@responsive-image/react/responsive-image.css";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
+  return [{ title: "Milan" }, { name: "description", content: "Achmed" }];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <div
+      style={{
+        color: "gray",
+        fontSize: "4rem",
+        fontFamily: '"Oswald", sans-serif',
+        fontOpticalSizing: "auto",
+        fontWeight: 500,
+        fontStyle: "normal",
+      }}
+    >
+      MILAN IS YAMAHA
+      <ResponsiveImage src={image} />
+    </div>
+  );
 }
